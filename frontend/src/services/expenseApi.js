@@ -1,6 +1,7 @@
 import axios from "axios";
 
-const API = "http://localhost:5000/api/expenses";
+// const API = "http://localhost:5000/api/expenses";
+const API = "https://expense-tracker-mern-98aa.onrender.com/api/expenses"
 
 const getConfig = () => {
 
